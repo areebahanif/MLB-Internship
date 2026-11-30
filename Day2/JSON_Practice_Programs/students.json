@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Areeba",
+        "age": 23,
+        "course": "Artificial Intelligence",
+        "marks": 95
+    },
+    {
+        "name": "Ali",
+        "age": 21,
+        "course": "Artificial Intelligence",
+        "marks": 90
+    },
+    {
+        "name": "Ali",
+        "age": 21,
+        "course": "Artificial Intelligence",
+        "marks": 90
+    }
+]
