@@ -1,0 +1,201 @@
+Name,Age,Math,Science,English,Gender,Study_Hours,Attendance,Previous_Score,Parent_Education,Internet_Access
+Areeba Khan,22.0,85,90,88,Female,3.5,92,82,Bachelor,Yes
+Ali Ahmed,21.0,70,75,80,Male,2.0,80,68,High School,Yes
+Sara Malik,23.0,95,88,92,Female,4.5,96,90,Master,Yes
+Ahmed Raza,20.0,60,65,70,Male,1.5,72,58,High School,No
+Zara Hussain,22.0,90,92,85,Female,4.0,94,87,Bachelor,Yes
+Usman Shah,24.0,75,80,78,Male,2.5,84,73,Bachelor,Yes
+Hina Siddiqui,21.0,88,85,90,Female,3.8,91,85,Master,Yes
+Hamza Iqbal,23.0,65,70,75,Male,1.8,76,63,High School,No
+Fatima Sheikh,20.0,92,95,87,Female,4.2,97,89,Master,Yes
+Bilal Qureshi,22.0,80,78,82,Male,3.0,88,77,Bachelor,Yes
+Ayesha Khan,24.0,38,46,30,Male,2.3,76,56,Bachelor,Yes
+Ayesha Ahmed,19.0,61,50,51,Male,3.9,95,74,High School,Yes
+Ayesha Malik,18.0,55,49,58,Female,3.8,98,86,Bachelor,Yes
+Ayesha Sheikh,23.0,37,37,33,Male,1.0,85,75,Master,No
+Ayesha Raza,20.0,36,38,30,Female,1.2,87,75,Master,Yes
+Ayesha Butt,21.0,42,32,33,Female,1.8,72,86,High School,Yes
+Ayesha Chaudhry,18.0,53,43,37,Female,3.3,100,88,Bachelor,Yes
+Ayesha Iqbal,20.0,46,49,41,Male,5.4,94,65,High School,No
+Ayesha Hussain,23.0,31,41,34,Female,2.8,87,78,Bachelor,Yes
+Ayesha Ali,20.0,35,42,41,Male,3.5,86,62,Bachelor,Yes
+Ayesha Shah,24.0,30,35,33,Male,2.0,89,60,High School,Yes
+Ayesha Qureshi,24.0,36,40,45,Female,2.0,79,80,Master,Yes
+Ayesha Abbasi,23.0,46,45,30,Female,1.0,88,56,Bachelor,Yes
+Ayesha Siddiqui,25.0,33,40,32,Male,3.2,77,75,Bachelor,Yes
+Ayesha Farooq,23.0,44,50,58,Female,4.2,89,77,Bachelor,No
+Ayesha Mirza,19.0,43,30,30,Male,2.8,79,83,High School,No
+Ayesha Javed,24.0,39,31,40,Female,4.7,93,59,High School,Yes
+Ayesha Aslam,23.0,36,34,56,Male,3.4,84,78,Bachelor,Yes
+Ayesha Akhtar,18.0,35,36,35,Male,3.2,87,71,Bachelor,No
+Ayesha Baig,20.0,38,47,55,Male,3.8,100,91,Bachelor,Yes
+Ayesha Rauf,19.0,38,47,38,Male,3.7,92,64,Bachelor,Yes
+Ayesha Tariq,25.0,36,42,32,Male,4.5,87,60,High School,Yes
+Ayesha Nawaz,23.0,30,31,39,Male,2.3,85,79,Bachelor,Yes
+Ayesha Saeed,25.0,39,30,32,Male,0.7,76,63,Bachelor,Yes
+Ayesha Zahid,20.0,44,38,45,Female,3.3,95,57,Master,Yes
+Ayesha Anwar,23.0,55,54,40,Female,2.5,99,84,Master,Yes
+Ayesha Younis,22.0,42,47,38,Male,3.2,86,78,Master,Yes
+Ayesha Latif,24.0,39,31,44,Female,5.0,100,40,High School,Yes
+Ayesha Hashmi,18.0,34,37,41,Male,2.0,84,62,Master,Yes
+Ayesha Kazmi,22.0,33,42,42,Male,4.0,69,60,Master,Yes
+Maham Khan,23.0,39,40,48,Male,4.2,79,81,High School,Yes
+Maham Ahmed,24.0,46,53,35,Female,3.7,75,91,High School,Yes
+Maham Malik,23.0,47,43,30,Male,4.4,83,98,High School,Yes
+Maham Sheikh,21.0,43,35,46,Female,2.7,91,81,Bachelor,No
+Maham Raza,,33,30,30,Female,2.5,77,60,Master,Yes
+Maham Butt,20.0,39,45,37,Female,4.3,84,59,High School,Yes
+Maham Chaudhry,19.0,41,46,30,Male,4.0,87,62,Master,Yes
+Maham Iqbal,20.0,36,39,30,Female,4.7,78,79,High School,Yes
+Maham Hussain,19.0,44,48,41,Male,3.4,77,88,Bachelor,Yes
+Maham Ali,19.0,33,52,46,Male,5.0,86,50,High School,Yes
+Maham Shah,24.0,32,45,30,Male,2.9,93,80,Bachelor,No
+Maham Qureshi,22.0,45,50,30,Male,2.0,80,84,High School,Yes
+Maham Abbasi,18.0,33,32,37,Female,1.0,78,77,Bachelor,Yes
+Maham Siddiqui,21.0,50,42,57,Female,2.0,84,98,High School,Yes
+Maham Farooq,20.0,45,51,32,Male,4.1,88,79,Bachelor,Yes
+Maham Mirza,23.0,30,33,39,Female,1.6,80,73,Master,Yes
+Maham Javed,24.0,37,35,46,Male,2.7,82,80,High School,No
+Maham Aslam,18.0,47,50,40,Male,5.5,83,66,Master,Yes
+Maham Akhtar,21.0,40,52,51,Female,4.1,75,60,Bachelor,Yes
+Maham Baig,21.0,49,50,53,Female,5.2,83,78,Bachelor,Yes
+Maham Rauf,25.0,38,46,40,Male,2.1,80,87,High School,Yes
+Maham Tariq,20.0,30,38,43,Male,0.5,99,70,High School,Yes
+Maham Nawaz,19.0,47,44,52,Female,4.9,80,84,High School,Yes
+Maham Saeed,19.0,30,39,43,Female,1.6,89,68,Master,Yes
+Maham Zahid,21.0,54,43,58,Female,3.3,88,93,High School,Yes
+Maham Anwar,22.0,45,34,38,Male,3.4,75,76,Bachelor,No
+Maham Younis,20.0,40,30,38,Male,2.2,74,79,Bachelor,Yes
+Maham Latif,21.0,48,60,45,Male,4.9,81,82,Bachelor,Yes
+Maham Hashmi,23.0,41,42,56,Female,4.9,91,57,Bachelor,Yes
+Maham Kazmi,20.0,56,30,34,Male,3.8,80,71,High School,Yes
+Noor Khan,25.0,43,55,46,Male,3.2,79,95,High School,Yes
+Noor Ahmed,19.0,43,33,35,Male,3.4,59,73,Bachelor,Yes
+Noor Malik,25.0,43,49,40,Female,2.0,81,90,Master,Yes
+Noor Sheikh,,38,44,39,Female,2.9,88,84,Bachelor,Yes
+Noor Raza,25.0,43,49,53,Male,3.1,89,51,Bachelor,Yes
+Noor Butt,24.0,32,39,33,Male,2.3,89,81,Master,Yes
+Noor Chaudhry,,49,54,40,Male,4.1,82,60,High School,Yes
+Noor Iqbal,22.0,30,37,42,Male,1.6,83,76,Bachelor,No
+Noor Hussain,19.0,40,45,48,Female,2.7,92,68,Master,Yes
+Noor Ali,20.0,30,31,32,Male,0.7,84,73,Bachelor,Yes
+Noor Shah,21.0,45,45,49,Female,3.7,64,72,High School,Yes
+Noor Qureshi,25.0,43,47,41,Male,4.0,94,76,Bachelor,No
+Noor Abbasi,24.0,42,33,35,Female,3.9,75,68,Bachelor,Yes
+Noor Siddiqui,22.0,62,69,56,Male,6.4,97,57,Master,Yes
+Noor Farooq,22.0,60,68,72,Male,4.2,100,61,Bachelor,Yes
+Noor Mirza,21.0,40,51,49,Male,2.2,92,84,High School,No
+Noor Javed,21.0,64,61,67,Female,6.1,93,94,Bachelor,No
+Noor Aslam,25.0,54,34,34,Male,2.2,100,76,Bachelor,Yes
+Noor Akhtar,18.0,49,76,61,Female,4.1,75,83,Bachelor,Yes
+Noor Baig,20.0,40,39,37,Male,4.0,87,85,High School,No
+Noor Rauf,21.0,33,32,39,Female,2.2,87,57,Bachelor,Yes
+Noor Tariq,23.0,30,39,32,Male,4.7,76,51,Bachelor,Yes
+Noor Nawaz,21.0,30,33,32,Female,3.6,100,72,High School,Yes
+Noor Saeed,,41,54,48,Male,3.8,80,50,Bachelor,Yes
+Noor Zahid,18.0,41,35,30,Male,2.5,78,70,High School,Yes
+Noor Anwar,20.0,43,37,36,Male,4.6,87,55,High School,Yes
+Noor Younis,18.0,36,33,34,Female,2.3,94,66,Bachelor,Yes
+Noor Latif,23.0,30,40,30,Male,1.2,80,64,Bachelor,Yes
+Noor Hashmi,21.0,40,47,51,Female,4.8,80,79,Bachelor,Yes
+Noor Kazmi,19.0,43,46,45,Male,2.7,90,65,Bachelor,Yes
+Iqra Khan,22.0,42,37,30,Male,3.2,72,59,High School,Yes
+Iqra Ahmed,21.0,38,50,39,Female,5.3,78,74,Bachelor,Yes
+Iqra Malik,21.0,65,56,59,Female,4.5,77,98,Bachelor,Yes
+Iqra Sheikh,22.0,42,38,57,Female,3.9,81,79,High School,Yes
+Iqra Raza,23.0,33,34,36,Male,4.4,84,50,Bachelor,Yes
+Iqra Butt,19.0,52,44,51,Female,2.4,100,74,High School,Yes
+Iqra Chaudhry,19.0,53,61,38,Female,4.0,93,98,Bachelor,Yes
+Iqra Iqbal,23.0,33,42,43,Female,4.4,85,75,Bachelor,Yes
+Iqra Hussain,25.0,49,40,47,Male,4.0,83,88,Bachelor,Yes
+Iqra Ali,22.0,38,51,40,Male,3.0,93,86,Master,Yes
+Iqra Shah,21.0,42,42,48,Female,0.5,89,87,Bachelor,Yes
+Iqra Qureshi,22.0,52,60,56,Male,3.8,93,86,High School,Yes
+Iqra Abbasi,18.0,53,35,47,Male,3.3,97,76,High School,Yes
+Iqra Siddiqui,20.0,52,41,45,Female,2.8,76,71,Bachelor,Yes
+Iqra Farooq,20.0,43,46,50,Female,4.1,65,70,Bachelor,Yes
+Iqra Mirza,21.0,56,42,51,Male,3.5,85,74,Bachelor,Yes
+Iqra Javed,23.0,49,39,42,Female,3.4,86,78,Bachelor,Yes
+Iqra Aslam,21.0,34,36,33,Female,1.6,88,58,Bachelor,No
+Iqra Akhtar,24.0,30,33,35,Female,1.6,80,70,Bachelor,Yes
+Iqra Baig,21.0,37,34,30,Male,3.6,83,73,Bachelor,Yes
+Iqra Rauf,18.0,42,44,30,Female,3.3,90,74,Master,Yes
+Iqra Tariq,23.0,33,36,32,Female,3.4,91,69,Bachelor,Yes
+Iqra Nawaz,24.0,50,59,52,Male,3.4,97,83,Bachelor,Yes
+Iqra Saeed,22.0,48,42,33,Male,3.7,66,72,Master,Yes
+Iqra Zahid,25.0,36,48,41,Male,3.2,70,68,Bachelor,Yes
+Iqra Anwar,21.0,37,42,38,Male,3.4,98,58,Bachelor,Yes
+Iqra Younis,,30,41,31,Female,3.5,90,64,Bachelor,Yes
+Iqra Latif,18.0,50,40,36,Male,4.2,92,76,Bachelor,No
+Iqra Hashmi,,47,45,44,Male,2.6,82,74,Master,Yes
+Iqra Kazmi,24.0,31,36,34,Female,4.1,81,49,Bachelor,Yes
+Laiba Khan,24.0,59,61,56,Female,3.9,87,84,Bachelor,Yes
+Laiba Ahmed,22.0,32,34,30,Male,3.3,77,65,High School,Yes
+Laiba Malik,24.0,35,35,30,Female,2.7,71,62,Master,Yes
+Laiba Sheikh,20.0,31,37,35,Male,3.6,75,86,High School,Yes
+Laiba Raza,23.0,59,57,66,Male,4.2,86,87,Master,Yes
+Laiba Butt,21.0,40,32,30,Male,2.0,91,64,Bachelor,Yes
+Laiba Chaudhry,20.0,42,43,36,Female,3.3,100,69,Master,Yes
+Laiba Iqbal,18.0,30,33,35,Female,3.3,88,58,High School,Yes
+Laiba Hussain,19.0,30,41,37,Male,2.5,89,83,High School,Yes
+Laiba Ali,,56,48,46,Male,2.5,100,84,Bachelor,Yes
+Laiba Shah,21.0,30,33,42,Male,1.5,78,68,Bachelor,No
+Laiba Qureshi,25.0,38,41,30,Female,2.0,76,90,Bachelor,Yes
+Laiba Abbasi,20.0,30,43,33,Male,1.5,80,84,High School,Yes
+Laiba Siddiqui,18.0,30,38,38,Female,2.5,84,72,High School,Yes
+Laiba Farooq,20.0,36,56,34,Male,2.6,100,82,Master,Yes
+Laiba Mirza,20.0,36,30,37,Female,2.6,82,53,Bachelor,Yes
+Laiba Javed,23.0,55,60,49,Male,3.6,97,70,Bachelor,Yes
+Laiba Aslam,23.0,47,45,41,Male,3.0,81,76,Bachelor,No
+Laiba Akhtar,23.0,41,47,54,Female,2.4,89,73,Bachelor,No
+Laiba Baig,20.0,30,43,37,Male,2.4,91,98,Master,Yes
+Laiba Rauf,21.0,50,55,45,Female,2.0,90,77,Master,Yes
+Laiba Tariq,22.0,57,61,69,Male,3.0,92,77,Bachelor,Yes
+Laiba Nawaz,22.0,30,41,30,Female,3.0,79,57,Bachelor,Yes
+Laiba Saeed,21.0,63,55,53,Male,5.0,98,71,High School,Yes
+Laiba Zahid,,46,46,45,Female,4.9,94,64,High School,Yes
+Laiba Anwar,24.0,41,46,48,Male,4.8,79,98,Bachelor,Yes
+Laiba Younis,22.0,59,65,65,Female,5.5,90,68,Bachelor,Yes
+Laiba Latif,25.0,52,44,45,Male,1.9,75,74,High School,Yes
+Laiba Hashmi,25.0,45,45,44,Female,3.9,86,88,Bachelor,Yes
+Laiba Kazmi,25.0,34,36,47,Male,4.0,74,81,High School,No
+Maryam Khan,25.0,30,32,37,Male,3.7,91,56,Master,Yes
+Maryam Ahmed,22.0,53,48,56,Male,5.5,100,81,High School,Yes
+Maryam Malik,20.0,61,51,53,Male,6.0,98,82,Bachelor,Yes
+Maryam Sheikh,19.0,32,37,35,Male,4.3,92,71,Bachelor,Yes
+Maryam Raza,18.0,30,46,43,Male,3.9,77,79,Bachelor,No
+Maryam Butt,25.0,54,61,43,Male,2.0,88,74,Bachelor,Yes
+Maryam Chaudhry,20.0,30,31,30,Female,2.0,96,56,Bachelor,Yes
+Maryam Iqbal,18.0,37,31,30,Female,4.0,84,66,Bachelor,No
+Maryam Hussain,18.0,30,38,34,Female,3.1,86,73,Master,No
+Maryam Ali,20.0,32,40,45,Male,1.7,70,66,Bachelor,Yes
+Maryam Shah,25.0,40,30,38,Male,3.1,77,79,High School,Yes
+Maryam Qureshi,20.0,36,30,33,Female,3.6,68,85,High School,No
+Maryam Abbasi,18.0,59,57,54,Female,4.2,100,76,High School,Yes
+Maryam Siddiqui,23.0,48,52,43,Male,3.1,89,69,Bachelor,Yes
+Maryam Farooq,18.0,43,56,36,Female,2.9,92,89,High School,Yes
+Maryam Mirza,21.0,45,45,43,Male,3.2,83,75,Master,Yes
+Maryam Javed,18.0,39,44,32,Female,3.4,72,77,High School,Yes
+Maryam Aslam,18.0,42,35,34,Male,1.9,87,64,Bachelor,Yes
+Maryam Akhtar,20.0,34,30,30,Male,4.1,79,70,High School,No
+Maryam Baig,18.0,35,35,37,Male,5.6,76,85,High School,No
+Maryam Rauf,24.0,38,51,41,Male,4.1,85,82,Bachelor,Yes
+Maryam Tariq,22.0,39,37,30,Female,1.6,86,71,Bachelor,Yes
+Maryam Nawaz,25.0,39,36,50,Female,3.3,83,73,High School,Yes
+Maryam Saeed,21.0,30,36,32,Female,1.3,78,75,Bachelor,Yes
+Maryam Zahid,22.0,33,38,30,Female,1.2,76,62,Master,Yes
+Maryam Anwar,22.0,42,45,50,Male,3.9,85,71,High School,Yes
+Maryam Younis,21.0,48,55,60,Male,3.3,96,67,High School,Yes
+Maryam Latif,22.0,30,38,30,Male,2.4,71,56,Bachelor,Yes
+Maryam Hashmi,22.0,30,44,33,Male,0.9,79,75,Bachelor,Yes
+Maryam Kazmi,25.0,35,37,34,Male,1.8,84,71,High School,Yes
+Zainab Khan,20.0,32,35,32,Female,3.4,84,55,High School,No
+Zainab Ahmed,25.0,45,42,31,Male,3.2,80,63,Master,Yes
+Zainab Malik,19.0,44,50,38,Female,4.0,100,72,Bachelor,Yes
+Zainab Sheikh,19.0,40,30,47,Male,4.9,89,40,Bachelor,Yes
+Zainab Raza,20.0,30,43,31,Male,2.8,76,75,High School,Yes
+Zainab Butt,25.0,46,55,40,Male,3.7,68,76,Master,Yes
+Zainab Chaudhry,19.0,45,42,45,Male,3.0,83,81,Bachelor,Yes
+Zainab Iqbal,24.0,41,41,33,Male,2.7,98,66,High School,Yes
+Zainab Hussain,22.0,33,32,31,Female,2.9,87,56,Bachelor,Yes
+Zainab Ali,23.0,39,49,38,Male,4.3,64,81,Master,Yes
