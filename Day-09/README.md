@@ -61,8 +61,6 @@ This makes them more effective for image classification.
 
 ## Incorrectly Classified Images
 
-## Incorrectly Classified Images
-
 ![Incorrect Predictions](./incorrect_predictions.png)
 
 ## Challenges Faced and Solutions
