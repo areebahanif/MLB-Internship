@@ -204,7 +204,7 @@ The SQLite database and required tables are automatically created if they do not
 ## Project Links
 
 - **Local Swagger UI:** http://127.0.0.1:8000/docs
-- **Public FastAPI Docs URL:** To be added after deployment.
+- **Public FastAPI Docs URL:** https://asthma-everyday-after-greene.trycloudflare.com/docs
 - **GitHub Repository:** https://github.com/areebahanif/MLB-Internship/tree/main/Day-14
 
 ## Conclusion
