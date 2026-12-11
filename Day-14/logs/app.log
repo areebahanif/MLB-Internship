@@ -1,0 +1,257 @@
+2026-12-10 14:14:58,280 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API started
+2026-12-10 14:18:13,223 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API stopped
+2026-12-10 14:18:25,439 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API started
+2026-12-10 14:18:58,263 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API stopped
+2026-12-10 14:19:09,505 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API started
+2026-12-10 14:20:20,753 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API stopped
+2026-12-10 14:20:31,770 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API started
+2026-12-10 14:22:26,502 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API stopped
+2026-12-10 14:22:37,911 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-10 14:22:38,032 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-10 14:22:38,105 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API started
+2026-12-10 14:22:38,222 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API stopped
+2026-12-10 14:22:50,792 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-10 14:22:50,932 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-10 14:22:51,011 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API started
+2026-12-10 14:56:47,539 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-10 14:56:47,604 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-10 14:56:47,634 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API started
+2026-12-10 14:56:53,441 | INFO | app.main | request_id=req_6c1c1f7a125d49c6879f7dcaa6c4614e | job_id=- | Request received: GET
+2026-12-10 14:56:53,442 | INFO | app.main | request_id=req_6c1c1f7a125d49c6879f7dcaa6c4614e | job_id=- | Request completed | status=200 | duration=0.001 seconds
+2026-12-10 14:56:53,578 | INFO | app.main | request_id=req_54be8615f5304d65afef829c7e0ed623 | job_id=- | Request received: GET
+2026-12-10 14:56:53,588 | INFO | app.main | request_id=req_54be8615f5304d65afef829c7e0ed623 | job_id=- | Request completed | status=200 | duration=0.010 seconds
+2026-12-10 14:57:04,738 | INFO | app.main | request_id=req_7c057e29e3874d74b24f946722c4782e | job_id=- | Request received: GET
+2026-12-10 14:57:04,741 | INFO | app.main | request_id=req_7c057e29e3874d74b24f946722c4782e | job_id=- | Request completed | status=200 | duration=0.003 seconds
+2026-12-10 14:57:29,012 | INFO | app.main | request_id=req_0c6d6b57d2c64b37a04e9ab84ac2b359 | job_id=- | Request received: GET
+2026-12-10 14:57:29,014 | INFO | app.main | request_id=req_0c6d6b57d2c64b37a04e9ab84ac2b359 | job_id=- | Request completed | status=200 | duration=0.002 seconds
+2026-12-10 14:57:31,217 | INFO | app.main | request_id=req_d21c4deceedd4f1f9bf75a22bfe006ab | job_id=- | Request received: GET
+2026-12-10 14:57:31,219 | INFO | app.main | request_id=req_d21c4deceedd4f1f9bf75a22bfe006ab | job_id=- | Request completed | status=200 | duration=0.001 seconds
+2026-12-10 14:57:53,263 | INFO | app.main | request_id=req_32d373fd701942cc8d4aaa3b22b454c7 | job_id=- | Request received: GET
+2026-12-10 14:57:53,265 | INFO | app.main | request_id=req_32d373fd701942cc8d4aaa3b22b454c7 | job_id=- | Request completed | status=200 | duration=0.001 seconds
+2026-12-10 14:57:56,122 | INFO | app.main | request_id=req_cff6c1df24e049559a72c3b98aa170df | job_id=- | Request received: GET
+2026-12-10 14:57:56,124 | INFO | app.main | request_id=req_cff6c1df24e049559a72c3b98aa170df | job_id=- | Request completed | status=200 | duration=0.001 seconds
+2026-12-10 15:00:40,062 | INFO | app.main | request_id=req_48120add6dbc49d2aeab0d859ee8f83f | job_id=- | Request received: POST
+2026-12-10 15:00:40,091 | INFO | app.routes.video | request_id=req_48120add6dbc49d2aeab0d859ee8f83f | job_id=- | Video upload received
+2026-12-10 15:00:40,266 | INFO | app.routes.video | request_id=req_48120add6dbc49d2aeab0d859ee8f83f | job_id=3579972447cd4c40a7439e73a6e8278f | Video validation successful
+2026-12-10 15:00:40,268 | INFO | app.main | request_id=req_48120add6dbc49d2aeab0d859ee8f83f | job_id=- | Request completed | status=202 | duration=0.206 seconds
+2026-12-10 15:00:40,270 | INFO | app.routes.video | request_id=req_48120add6dbc49d2aeab0d859ee8f83f | job_id=3579972447cd4c40a7439e73a6e8278f | Job started | confidence=0.25
+2026-12-10 15:00:40,271 | INFO | app.services.video_processor | request_id=- | job_id=- | YOLO video inference started
+2026-12-10 15:00:40,300 | INFO | app.services.video_processor | request_id=- | job_id=- | Video properties | frames=288 | fps=25.00 | resolution=608x1080
+2026-12-10 15:01:19,467 | INFO | app.services.video_processor | request_id=- | job_id=- | YOLO inference completed | frames=285 | detections=285 | average_fps=7.27 | processing_time=39.20 seconds
+2026-12-10 15:01:19,468 | INFO | app.routes.video | request_id=req_48120add6dbc49d2aeab0d859ee8f83f | job_id=3579972447cd4c40a7439e73a6e8278f | Video processing completed successfully
+2026-12-10 15:01:19,468 | INFO | app.routes.video | request_id=req_48120add6dbc49d2aeab0d859ee8f83f | job_id=3579972447cd4c40a7439e73a6e8278f | Job ended | duration=39.199 seconds
+2026-12-10 15:02:10,535 | INFO | app.main | request_id=req_2ee02ee4758e4f33b607f305eb148fc1 | job_id=- | Request received: GET
+2026-12-10 15:02:10,537 | INFO | app.main | request_id=req_2ee02ee4758e4f33b607f305eb148fc1 | job_id=- | Request completed | status=200 | duration=0.002 seconds
+2026-12-10 15:04:11,051 | INFO | app.main | request_id=req_18edf47c9925434cba9d5c616022de3f | job_id=- | Request received: GET
+2026-12-10 15:04:11,075 | INFO | app.main | request_id=req_18edf47c9925434cba9d5c616022de3f | job_id=- | Request completed | status=200 | duration=0.023 seconds
+2026-12-10 15:10:33,431 | INFO | app.main | request_id=req_913a9eef9e1e4eefbe0f18f99afadb10 | job_id=- | Request received: POST
+2026-12-10 15:10:33,434 | INFO | app.routes.video | request_id=req_913a9eef9e1e4eefbe0f18f99afadb10 | job_id=- | Video upload received
+2026-12-10 15:10:33,435 | WARNING | app.exceptions | request_id=req_913a9eef9e1e4eefbe0f18f99afadb10 | job_id=- | HTTP error: Unsupported video format
+2026-12-10 15:10:33,436 | INFO | app.main | request_id=req_913a9eef9e1e4eefbe0f18f99afadb10 | job_id=- | Request completed | status=415 | duration=0.005 seconds
+2026-12-10 15:12:10,120 | INFO | app.main | request_id=req_5e66d986a8c141099ffd39ab4027ddc1 | job_id=- | Request received: POST
+2026-12-10 15:12:10,584 | INFO | app.routes.video | request_id=req_5e66d986a8c141099ffd39ab4027ddc1 | job_id=- | Video upload received
+2026-12-10 15:12:10,663 | INFO | app.routes.video | request_id=req_5e66d986a8c141099ffd39ab4027ddc1 | job_id=c2f937529ea7420c8e09966783bdd92d | Video validation successful
+2026-12-10 15:12:10,664 | INFO | app.main | request_id=req_5e66d986a8c141099ffd39ab4027ddc1 | job_id=- | Request completed | status=202 | duration=0.544 seconds
+2026-12-10 15:12:10,665 | INFO | app.routes.video | request_id=req_5e66d986a8c141099ffd39ab4027ddc1 | job_id=c2f937529ea7420c8e09966783bdd92d | Job started | confidence=0.25
+2026-12-10 15:12:10,665 | INFO | app.services.video_processor | request_id=- | job_id=- | YOLO video inference started
+2026-12-10 15:12:10,668 | INFO | app.services.video_processor | request_id=- | job_id=- | Video properties | frames=1798 | fps=59.94 | resolution=1280x720
+2026-12-10 15:16:05,278 | INFO | app.services.video_processor | request_id=- | job_id=- | YOLO inference completed | frames=1798 | detections=3730 | average_fps=7.66 | processing_time=234.61 seconds
+2026-12-10 15:16:05,281 | INFO | app.routes.video | request_id=req_5e66d986a8c141099ffd39ab4027ddc1 | job_id=c2f937529ea7420c8e09966783bdd92d | Video processing completed successfully
+2026-12-10 15:16:05,281 | INFO | app.routes.video | request_id=req_5e66d986a8c141099ffd39ab4027ddc1 | job_id=c2f937529ea7420c8e09966783bdd92d | Job ended | duration=234.617 seconds
+2026-12-10 15:20:41,631 | INFO | app.main | request_id=req_98788be2f2e245e881e0dfd223733e92 | job_id=- | Request received: POST
+2026-12-10 15:20:42,511 | INFO | app.routes.video | request_id=req_98788be2f2e245e881e0dfd223733e92 | job_id=- | Video upload received
+2026-12-10 15:20:42,655 | WARNING | app.exceptions | request_id=req_98788be2f2e245e881e0dfd223733e92 | job_id=- | HTTP error: Video exceeds 100 MB limit
+2026-12-10 15:20:42,656 | INFO | app.main | request_id=req_98788be2f2e245e881e0dfd223733e92 | job_id=- | Request completed | status=413 | duration=1.025 seconds
+2026-12-10 15:27:42,803 | INFO | app.main | request_id=req_5e2cd4bf55104bd69ae174e6f53cf457 | job_id=- | Request received: POST
+2026-12-10 15:27:42,806 | INFO | app.routes.video | request_id=req_5e2cd4bf55104bd69ae174e6f53cf457 | job_id=- | Video upload received
+2026-12-10 15:27:43,305 | WARNING | app.exceptions | request_id=req_5e2cd4bf55104bd69ae174e6f53cf457 | job_id=- | HTTP error: Invalid or corrupted video
+2026-12-10 15:27:43,305 | INFO | app.main | request_id=req_5e2cd4bf55104bd69ae174e6f53cf457 | job_id=- | Request completed | status=422 | duration=0.502 seconds
+2026-12-10 15:29:57,666 | INFO | app.main | request_id=req_ea5e49ec25ef40569ea3177008daac95 | job_id=- | Request received: POST
+2026-12-10 15:29:57,668 | INFO | app.routes.video | request_id=req_ea5e49ec25ef40569ea3177008daac95 | job_id=- | Video upload received
+2026-12-10 15:29:57,670 | WARNING | app.exceptions | request_id=req_ea5e49ec25ef40569ea3177008daac95 | job_id=- | HTTP error: Uploaded video is empty
+2026-12-10 15:29:57,671 | INFO | app.main | request_id=req_ea5e49ec25ef40569ea3177008daac95 | job_id=- | Request completed | status=400 | duration=0.004 seconds
+2026-12-10 15:33:54,388 | INFO | app.main | request_id=req_a90d61bd0d8f4bd18bf6efff7d8f6c3d | job_id=- | Request received: POST
+2026-12-10 15:33:54,393 | WARNING | app.exceptions | request_id=req_a90d61bd0d8f4bd18bf6efff7d8f6c3d | job_id=- | Request validation failed
+2026-12-10 15:33:54,394 | INFO | app.main | request_id=req_a90d61bd0d8f4bd18bf6efff7d8f6c3d | job_id=- | Request completed | status=422 | duration=0.007 seconds
+2026-12-10 15:36:40,297 | INFO | app.main | request_id=req_cc0e468beafa412d92682720ee933881 | job_id=- | Request received: POST
+2026-12-10 15:36:40,318 | WARNING | app.exceptions | request_id=req_cc0e468beafa412d92682720ee933881 | job_id=- | Request validation failed
+2026-12-10 15:36:40,319 | INFO | app.main | request_id=req_cc0e468beafa412d92682720ee933881 | job_id=- | Request completed | status=422 | duration=0.022 seconds
+2026-12-10 15:41:42,747 | INFO | app.main | request_id=req_b6c11fde41f9432d874e75110c2bf3ff | job_id=- | Request received: POST
+2026-12-10 15:41:42,749 | WARNING | app.exceptions | request_id=req_b6c11fde41f9432d874e75110c2bf3ff | job_id=- | Request validation failed
+2026-12-10 15:41:42,749 | INFO | app.main | request_id=req_b6c11fde41f9432d874e75110c2bf3ff | job_id=- | Request completed | status=422 | duration=0.003 seconds
+2026-12-10 15:43:00,966 | INFO | app.main | request_id=req_6dcf12862c044c778baff4dbddeb2b8f | job_id=- | Request received: POST
+2026-12-10 15:43:00,981 | INFO | app.routes.video | request_id=req_6dcf12862c044c778baff4dbddeb2b8f | job_id=- | Video upload received
+2026-12-10 15:43:01,052 | INFO | app.routes.video | request_id=req_6dcf12862c044c778baff4dbddeb2b8f | job_id=7f3102be89bc4c74a6befdc1bd214d44 | Video validation successful
+2026-12-10 15:43:01,052 | INFO | app.main | request_id=req_6dcf12862c044c778baff4dbddeb2b8f | job_id=- | Request completed | status=202 | duration=0.086 seconds
+2026-12-10 15:43:01,053 | INFO | app.routes.video | request_id=req_6dcf12862c044c778baff4dbddeb2b8f | job_id=7f3102be89bc4c74a6befdc1bd214d44 | Job started | confidence=0.25
+2026-12-10 15:43:01,054 | INFO | app.services.video_processor | request_id=- | job_id=- | YOLO video inference started
+2026-12-10 15:43:01,081 | INFO | app.services.video_processor | request_id=- | job_id=- | Video properties | frames=288 | fps=25.00 | resolution=608x1080
+2026-12-10 15:43:15,790 | INFO | app.main | request_id=req_77e88080d10046c39f73637b46b166e8 | job_id=- | Request received: GET
+2026-12-10 15:43:15,793 | WARNING | app.exceptions | request_id=req_77e88080d10046c39f73637b46b166e8 | job_id=- | HTTP error: Job ID not found
+2026-12-10 15:43:15,795 | INFO | app.main | request_id=req_77e88080d10046c39f73637b46b166e8 | job_id=- | Request completed | status=404 | duration=0.005 seconds
+2026-12-10 15:43:41,731 | INFO | app.services.video_processor | request_id=- | job_id=- | YOLO inference completed | frames=285 | detections=285 | average_fps=7.01 | processing_time=40.68 seconds
+2026-12-10 15:43:41,732 | INFO | app.routes.video | request_id=req_6dcf12862c044c778baff4dbddeb2b8f | job_id=7f3102be89bc4c74a6befdc1bd214d44 | Video processing completed successfully
+2026-12-10 15:43:41,732 | INFO | app.routes.video | request_id=req_6dcf12862c044c778baff4dbddeb2b8f | job_id=7f3102be89bc4c74a6befdc1bd214d44 | Job ended | duration=40.679 seconds
+2026-12-10 15:48:04,380 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API stopped
+2026-12-10 15:48:12,386 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-10 15:48:12,463 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-10 15:48:12,497 | INFO | app.main | request_id=- | job_id=- | AI Video Processing API started
+2026-12-10 15:48:12,524 | INFO | app.main | request_id=req_91843605ced74364b29a9b1e0ea965d3 | job_id=- | Request received: GET
+2026-12-10 15:48:12,525 | INFO | app.main | request_id=req_91843605ced74364b29a9b1e0ea965d3 | job_id=- | Request completed | status=200 | duration=0.001 seconds
+2026-12-10 15:48:12,700 | INFO | app.main | request_id=req_9fddc1538b6d419d935cd5e3e1454aa0 | job_id=- | Request received: GET
+2026-12-10 15:48:12,725 | INFO | app.main | request_id=req_9fddc1538b6d419d935cd5e3e1454aa0 | job_id=- | Request completed | status=200 | duration=0.025 seconds
+2026-12-10 15:48:30,259 | INFO | app.main | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=- | Request received: POST
+2026-12-10 15:48:30,288 | INFO | app.routes.video | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=- | Video upload received
+2026-12-10 15:48:30,373 | INFO | app.routes.video | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=209d933c2f9040559e93e884ae3e1663 | Video validation successful
+2026-12-10 15:48:30,374 | INFO | app.main | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=- | Request completed | status=202 | duration=0.115 seconds
+2026-12-10 15:48:30,375 | INFO | app.routes.video | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=209d933c2f9040559e93e884ae3e1663 | Job started | confidence=0.25
+2026-12-10 15:48:30,375 | INFO | app.services.video_processor | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=209d933c2f9040559e93e884ae3e1663 | YOLO video inference started
+2026-12-10 15:48:30,399 | INFO | app.services.video_processor | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=209d933c2f9040559e93e884ae3e1663 | Video properties | frames=288 | fps=25.00 | resolution=608x1080
+2026-12-10 15:48:32,552 | INFO | app.main | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=- | Request received: POST
+2026-12-10 15:48:32,575 | INFO | app.routes.video | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=- | Video upload received
+2026-12-10 15:48:32,670 | INFO | app.routes.video | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=ce40e2d68e6d4b5f87818b965c1e834e | Video validation successful
+2026-12-10 15:48:32,671 | INFO | app.main | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=- | Request completed | status=202 | duration=0.119 seconds
+2026-12-10 15:48:32,673 | INFO | app.routes.video | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=ce40e2d68e6d4b5f87818b965c1e834e | Job started | confidence=0.25
+2026-12-10 15:48:32,673 | INFO | app.services.video_processor | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=ce40e2d68e6d4b5f87818b965c1e834e | YOLO video inference started
+2026-12-10 15:48:32,707 | INFO | app.services.video_processor | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=ce40e2d68e6d4b5f87818b965c1e834e | Video properties | frames=288 | fps=25.00 | resolution=608x1080
+2026-12-10 15:49:57,369 | INFO | app.services.video_processor | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=209d933c2f9040559e93e884ae3e1663 | YOLO inference completed | frames=285 | detections=285 | average_fps=3.28 | processing_time=86.99 seconds
+2026-12-10 15:49:57,371 | INFO | app.routes.video | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=209d933c2f9040559e93e884ae3e1663 | Video processing completed successfully
+2026-12-10 15:49:57,373 | INFO | app.routes.video | request_id=req_a89d9659b80d4794b79e094e4cf74ef3 | job_id=209d933c2f9040559e93e884ae3e1663 | Job ended | duration=86.998 seconds
+2026-12-10 15:49:59,212 | INFO | app.services.video_processor | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=ce40e2d68e6d4b5f87818b965c1e834e | YOLO inference completed | frames=285 | detections=285 | average_fps=3.29 | processing_time=86.54 seconds
+2026-12-10 15:49:59,212 | INFO | app.routes.video | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=ce40e2d68e6d4b5f87818b965c1e834e | Video processing completed successfully
+2026-12-10 15:49:59,212 | INFO | app.routes.video | request_id=req_f0618ce40f634a8aa3627ab39423436c | job_id=ce40e2d68e6d4b5f87818b965c1e834e | Job ended | duration=86.540 seconds
+2026-12-10 17:22:38,634 | INFO | app.main | request_id=req_1d2bdced285b4e5d863e81b5e76b4318 | job_id=- | Request received: GET
+2026-12-10 17:22:38,639 | INFO | app.main | request_id=req_1d2bdced285b4e5d863e81b5e76b4318 | job_id=- | Request completed | status=200 | duration=0.005 seconds
+2026-12-10 17:22:39,024 | INFO | app.main | request_id=req_e25c107e107b400c9bc0a09135d26087 | job_id=- | Request received: GET
+2026-12-10 17:22:39,026 | INFO | app.main | request_id=req_e25c107e107b400c9bc0a09135d26087 | job_id=- | Request completed | status=200 | duration=0.002 seconds
+2026-12-10 17:22:44,372 | INFO | app.main | request_id=req_151a9f59ed4b4233b03406ae6eda6ace | job_id=- | Request received: GET
+2026-12-10 17:22:44,378 | INFO | app.main | request_id=req_151a9f59ed4b4233b03406ae6eda6ace | job_id=- | Request completed | status=200 | duration=0.006 seconds
+2026-12-10 17:42:12,753 | INFO | app.main | request_id=req_3e9a221f64854a1bb5a7f20455eb8025 | job_id=- | Request received: GET
+2026-12-10 17:42:12,757 | INFO | app.main | request_id=req_3e9a221f64854a1bb5a7f20455eb8025 | job_id=- | Request completed | status=200 | duration=0.004 seconds
+2026-12-10 17:42:18,057 | INFO | app.main | request_id=req_a306f2532d7d4c788d7df356537da308 | job_id=- | Request received: GET
+2026-12-10 17:42:18,066 | INFO | app.main | request_id=req_a306f2532d7d4c788d7df356537da308 | job_id=- | Request completed | status=200 | duration=0.009 seconds
+2026-12-10 17:42:52,731 | INFO | app.main | request_id=req_3c592caa4c7a4c159a5d12b92561c523 | job_id=- | Request received: GET
+2026-12-10 17:42:52,736 | INFO | app.main | request_id=req_3c592caa4c7a4c159a5d12b92561c523 | job_id=- | Request completed | status=200 | duration=0.005 seconds
+2026-12-10 17:42:54,248 | INFO | app.main | request_id=req_b9a17b36d52e44fdbafbe17d9e64acd6 | job_id=- | Request received: GET
+2026-12-10 17:42:54,250 | INFO | app.main | request_id=req_b9a17b36d52e44fdbafbe17d9e64acd6 | job_id=- | Request completed | status=200 | duration=0.002 seconds
+2026-12-10 17:43:25,887 | INFO | app.main | request_id=req_339912a32b664994877a7c6a0441c1ae | job_id=- | Request received: POST
+2026-12-10 17:43:25,936 | INFO | app.routes.video | request_id=req_339912a32b664994877a7c6a0441c1ae | job_id=- | Video upload received
+2026-12-10 17:43:25,944 | WARNING | app.exceptions | request_id=req_339912a32b664994877a7c6a0441c1ae | job_id=- | HTTP error: Unsupported video format
+2026-12-10 17:43:25,946 | INFO | app.main | request_id=req_339912a32b664994877a7c6a0441c1ae | job_id=- | Request completed | status=415 | duration=0.058 seconds
+2026-12-10 17:44:23,990 | INFO | app.main | request_id=req_164dc2b46b1b4a458ce0fef7dcfa2c79 | job_id=- | Request received: POST
+2026-12-10 17:44:24,000 | INFO | app.routes.video | request_id=req_164dc2b46b1b4a458ce0fef7dcfa2c79 | job_id=- | Video upload received
+2026-12-10 17:44:24,010 | WARNING | app.exceptions | request_id=req_164dc2b46b1b4a458ce0fef7dcfa2c79 | job_id=- | HTTP error: Unsupported video format
+2026-12-10 17:44:24,012 | INFO | app.main | request_id=req_164dc2b46b1b4a458ce0fef7dcfa2c79 | job_id=- | Request completed | status=415 | duration=0.022 seconds
+2026-12-10 17:44:43,462 | INFO | app.main | request_id=req_0e4d523625024bb89553606202045a10 | job_id=- | Request received: POST
+2026-12-10 17:44:43,553 | WARNING | app.exceptions | request_id=req_0e4d523625024bb89553606202045a10 | job_id=- | Request validation failed
+2026-12-10 17:44:43,556 | INFO | app.main | request_id=req_0e4d523625024bb89553606202045a10 | job_id=- | Request completed | status=422 | duration=0.094 seconds
+2026-12-11 16:05:47,465 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-11 16:05:47,603 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-11 16:06:48,232 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-11 16:06:48,386 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-11 16:10:56,777 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-11 16:10:56,940 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-11 16:10:57,001 | INFO | app.main | request_id=- | job_id=- | SQLite database initialized successfully
+2026-12-11 16:10:57,002 | INFO | app.main | request_id=- | job_id=- | AI Processing History API started
+2026-12-11 16:11:04,493 | INFO | app.main | request_id=- | job_id=- | AI Processing History API stopped
+2026-12-11 16:11:28,388 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-11 16:11:28,565 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-11 16:11:28,602 | INFO | app.main | request_id=- | job_id=- | SQLite database initialized successfully
+2026-12-11 16:11:28,602 | INFO | app.main | request_id=- | job_id=- | AI Processing History API started
+2026-12-11 16:11:56,308 | INFO | app.main | request_id=req_ac2547d3b4a64c6981ac2582a45f1569 | job_id=- | Request received: GET /docs
+2026-12-11 16:11:56,309 | INFO | app.main | request_id=req_ac2547d3b4a64c6981ac2582a45f1569 | job_id=- | Request completed | status=200 | duration=0.002 seconds
+2026-12-11 16:11:57,382 | INFO | app.main | request_id=req_bc619afce4f74536b2df2b6e4089c77d | job_id=- | Request received: GET /openapi.json
+2026-12-11 16:11:57,411 | INFO | app.main | request_id=req_bc619afce4f74536b2df2b6e4089c77d | job_id=- | Request completed | status=200 | duration=0.030 seconds
+2026-12-11 16:14:16,059 | INFO | app.main | request_id=req_f3dc5012f1e8401a8f977325fa2f2633 | job_id=- | Request received: GET /
+2026-12-11 16:14:16,061 | INFO | app.main | request_id=req_f3dc5012f1e8401a8f977325fa2f2633 | job_id=- | Request completed | status=200 | duration=0.002 seconds
+2026-12-11 16:14:41,454 | INFO | app.main | request_id=req_eb12d89425654079a15e7a58b827e70d | job_id=- | Request received: GET /health
+2026-12-11 16:14:41,456 | INFO | app.main | request_id=req_eb12d89425654079a15e7a58b827e70d | job_id=- | Request completed | status=200 | duration=0.002 seconds
+2026-12-11 16:15:05,136 | INFO | app.main | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=- | Request received: POST /video/process
+2026-12-11 16:15:05,169 | INFO | app.routes.video | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=- | Video upload received
+2026-12-11 16:15:05,335 | INFO | app.routes.video | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=7b84456a41a741419a763417471da83e | Video validation successful
+2026-12-11 16:15:05,366 | INFO | app.routes.video | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=7b84456a41a741419a763417471da83e | Job successfully created in database
+2026-12-11 16:15:05,367 | INFO | app.main | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=- | Request completed | status=202 | duration=0.232 seconds
+2026-12-11 16:15:05,369 | INFO | app.routes.video | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=7b84456a41a741419a763417471da83e | Job started | confidence=0.25
+2026-12-11 16:15:05,389 | INFO | app.services.video_processor | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=7b84456a41a741419a763417471da83e | YOLO video inference started
+2026-12-11 16:15:05,416 | INFO | app.services.video_processor | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=7b84456a41a741419a763417471da83e | Video properties | frames=288 | fps=25.00 | resolution=608x1080
+2026-12-11 16:15:20,478 | INFO | app.main | request_id=req_00986770fb4d488c91ba425449e972a6 | job_id=- | Request received: GET /video/status/7b84456a41a741419a763417471da83e"
+2026-12-11 16:15:20,486 | WARNING | app.exceptions | request_id=req_00986770fb4d488c91ba425449e972a6 | job_id=- | HTTP error: Dear user, no job was found with the provided Job ID. Please check your Job ID and try again.
+2026-12-11 16:15:20,487 | INFO | app.main | request_id=req_00986770fb4d488c91ba425449e972a6 | job_id=- | Request completed | status=404 | duration=0.008 seconds
+2026-12-11 16:15:41,973 | INFO | app.services.video_processor | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=7b84456a41a741419a763417471da83e | YOLO inference completed | frames=285 | detections=285 | average_fps=7.79 | processing_time=36.58 seconds
+2026-12-11 16:15:41,989 | INFO | app.routes.video | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=7b84456a41a741419a763417471da83e | Video processing completed and results saved in database
+2026-12-11 16:15:41,990 | INFO | app.routes.video | request_id=req_1ae966f20e264d1da11dade95e6fe932 | job_id=7b84456a41a741419a763417471da83e | Job ended | duration=36.621 seconds
+2026-12-11 16:15:42,095 | INFO | app.main | request_id=req_fe982a9767c7418683a93abfcda5b4b8 | job_id=- | Request received: GET /video/status/7b84456a41a741419a763417471da83e
+2026-12-11 16:15:42,098 | INFO | app.main | request_id=req_fe982a9767c7418683a93abfcda5b4b8 | job_id=- | Request completed | status=200 | duration=0.004 seconds
+2026-12-11 16:15:53,263 | INFO | app.main | request_id=req_9eeac8ae755a49758d8ef21bd791a37a | job_id=- | Request received: GET /video/result/7b84456a41a741419a763417471da83e
+2026-12-11 16:15:53,278 | INFO | app.main | request_id=req_9eeac8ae755a49758d8ef21bd791a37a | job_id=- | Request completed | status=200 | duration=0.016 seconds
+2026-12-11 16:22:58,140 | INFO | app.main | request_id=req_e4130b1a2c9d457da4b9cf6e41017d6c | job_id=- | Request received: GET /jobs
+2026-12-11 16:22:58,146 | INFO | app.routes.jobs | request_id=req_e4130b1a2c9d457da4b9cf6e41017d6c | job_id=- | Job history retrieved | status=all | total_jobs=1
+2026-12-11 16:22:58,159 | INFO | app.main | request_id=req_e4130b1a2c9d457da4b9cf6e41017d6c | job_id=- | Request completed | status=200 | duration=0.019 seconds
+2026-12-11 16:25:01,592 | INFO | app.main | request_id=req_41c143d329444cc6a74ba7db4da20a42 | job_id=- | Request received: GET /jobs/7b84456a41a741419a763417471da83e
+2026-12-11 16:25:01,598 | INFO | app.routes.jobs | request_id=req_41c143d329444cc6a74ba7db4da20a42 | job_id=7b84456a41a741419a763417471da83e | Job record retrieved successfully
+2026-12-11 16:25:01,600 | INFO | app.main | request_id=req_41c143d329444cc6a74ba7db4da20a42 | job_id=- | Request completed | status=200 | duration=0.008 seconds
+2026-12-11 16:26:36,968 | INFO | app.main | request_id=req_d679e14cf71043799957a8cc9daeae5b | job_id=- | Request received: GET /jobs
+2026-12-11 16:26:36,972 | INFO | app.routes.jobs | request_id=req_d679e14cf71043799957a8cc9daeae5b | job_id=- | Job history retrieved | status=completed | total_jobs=1
+2026-12-11 16:26:36,974 | INFO | app.main | request_id=req_d679e14cf71043799957a8cc9daeae5b | job_id=- | Request completed | status=200 | duration=0.005 seconds
+2026-12-11 16:28:19,068 | INFO | app.main | request_id=- | job_id=- | AI Processing History API stopped
+2026-12-11 16:28:28,783 | INFO | app.services.detector | request_id=- | job_id=- | Loading YOLO model
+2026-12-11 16:28:28,933 | INFO | app.services.detector | request_id=- | job_id=- | YOLO model loaded successfully
+2026-12-11 16:28:28,971 | INFO | app.main | request_id=- | job_id=- | SQLite database initialized successfully
+2026-12-11 16:28:28,972 | INFO | app.main | request_id=- | job_id=- | AI Processing History API started
+2026-12-11 16:28:56,637 | INFO | app.main | request_id=req_4c3a06682a0c401fbf1c91d053cdb9cf | job_id=- | Request received: GET /docs
+2026-12-11 16:28:56,638 | INFO | app.main | request_id=req_4c3a06682a0c401fbf1c91d053cdb9cf | job_id=- | Request completed | status=200 | duration=0.001 seconds
+2026-12-11 16:28:56,886 | INFO | app.main | request_id=req_5d22f0cddb654cbd8d3b6e3f5140be3e | job_id=- | Request received: GET /openapi.json
+2026-12-11 16:28:56,903 | INFO | app.main | request_id=req_5d22f0cddb654cbd8d3b6e3f5140be3e | job_id=- | Request completed | status=200 | duration=0.018 seconds
+2026-12-11 16:29:32,889 | INFO | app.main | request_id=req_d493bb2112c54600b35475eafd377a65 | job_id=- | Request received: GET /jobs
+2026-12-11 16:29:32,900 | INFO | app.routes.jobs | request_id=req_d493bb2112c54600b35475eafd377a65 | job_id=- | Job history retrieved | status=all | total_jobs=1
+2026-12-11 16:29:32,902 | INFO | app.main | request_id=req_d493bb2112c54600b35475eafd377a65 | job_id=- | Request completed | status=200 | duration=0.013 seconds
+2026-12-11 16:30:32,193 | INFO | app.main | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=- | Request received: POST /video/process
+2026-12-11 16:30:32,204 | INFO | app.routes.video | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=- | Video upload received
+2026-12-11 16:30:32,275 | INFO | app.routes.video | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=2b68d59418434aa595e6e6bbf3e7425e | Video validation successful
+2026-12-11 16:30:32,304 | INFO | app.routes.video | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=2b68d59418434aa595e6e6bbf3e7425e | Job successfully created in database
+2026-12-11 16:30:32,305 | INFO | app.main | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=- | Request completed | status=202 | duration=0.112 seconds
+2026-12-11 16:30:32,307 | INFO | app.routes.video | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=2b68d59418434aa595e6e6bbf3e7425e | Job started | confidence=0.25
+2026-12-11 16:30:32,335 | INFO | app.services.video_processor | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=2b68d59418434aa595e6e6bbf3e7425e | YOLO video inference started
+2026-12-11 16:30:32,349 | INFO | app.services.video_processor | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=2b68d59418434aa595e6e6bbf3e7425e | Video properties | frames=188 | fps=29.97 | resolution=480x854
+2026-12-11 16:30:56,664 | INFO | app.services.video_processor | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=2b68d59418434aa595e6e6bbf3e7425e | YOLO inference completed | frames=185 | detections=2126 | average_fps=7.60 | processing_time=24.33 seconds
+2026-12-11 16:30:56,688 | INFO | app.routes.video | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=2b68d59418434aa595e6e6bbf3e7425e | Video processing completed and results saved in database
+2026-12-11 16:30:56,688 | INFO | app.routes.video | request_id=req_53fec231c81c4b18b955ca0b8fc898e7 | job_id=2b68d59418434aa595e6e6bbf3e7425e | Job ended | duration=24.381 seconds
+2026-12-11 16:31:34,947 | INFO | app.main | request_id=req_ba53b16bdb0a486c87ffb41e3aaa0419 | job_id=- | Request received: DELETE /jobs/7b84456a41a741419a763417471da83e
+2026-12-11 16:31:34,978 | INFO | app.routes.jobs | request_id=req_ba53b16bdb0a486c87ffb41e3aaa0419 | job_id=7b84456a41a741419a763417471da83e | Job record deleted successfully
+2026-12-11 16:31:34,982 | INFO | app.main | request_id=req_ba53b16bdb0a486c87ffb41e3aaa0419 | job_id=- | Request completed | status=200 | duration=0.035 seconds
+2026-12-11 16:32:20,967 | INFO | app.main | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=- | Request received: POST /video/process
+2026-12-11 16:32:21,093 | INFO | app.routes.video | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=- | Video upload received
+2026-12-11 16:32:21,305 | INFO | app.routes.video | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=547181ff8bd34de58c618604a2e829bf | Video validation successful
+2026-12-11 16:32:21,325 | INFO | app.routes.video | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=547181ff8bd34de58c618604a2e829bf | Job successfully created in database
+2026-12-11 16:32:21,333 | INFO | app.main | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=- | Request completed | status=202 | duration=0.366 seconds
+2026-12-11 16:32:21,344 | INFO | app.routes.video | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=547181ff8bd34de58c618604a2e829bf | Job started | confidence=0.25
+2026-12-11 16:32:21,360 | INFO | app.services.video_processor | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=547181ff8bd34de58c618604a2e829bf | YOLO video inference started
+2026-12-11 16:32:21,367 | INFO | app.services.video_processor | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=547181ff8bd34de58c618604a2e829bf | Video properties | frames=226 | fps=25.00 | resolution=2304x1296
+2026-12-11 16:33:00,514 | INFO | app.main | request_id=req_cabdc053080c459184b358a747d0c686 | job_id=- | Request received: GET /jobs/7b84456a41a741419a763417471da83e
+2026-12-11 16:33:00,525 | WARNING | app.exceptions | request_id=req_cabdc053080c459184b358a747d0c686 | job_id=- | HTTP error: Dear user, no job was found with the provided Job ID. Please check your Job ID and try again.
+2026-12-11 16:33:00,527 | INFO | app.main | request_id=req_cabdc053080c459184b358a747d0c686 | job_id=- | Request completed | status=404 | duration=0.013 seconds
+2026-12-11 16:33:05,284 | INFO | app.services.video_processor | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=547181ff8bd34de58c618604a2e829bf | YOLO inference completed | frames=226 | detections=1430 | average_fps=5.15 | processing_time=43.92 seconds
+2026-12-11 16:33:05,314 | INFO | app.routes.video | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=547181ff8bd34de58c618604a2e829bf | Video processing completed and results saved in database
+2026-12-11 16:33:05,315 | INFO | app.routes.video | request_id=req_4812690da21f4aa1baa31138d268edae | job_id=547181ff8bd34de58c618604a2e829bf | Job ended | duration=43.970 seconds
+2026-12-11 16:34:14,740 | INFO | app.main | request_id=req_eb638624f8c94c34b6f132199e69daff | job_id=- | Request received: POST /video/process
+2026-12-11 16:34:14,743 | INFO | app.routes.video | request_id=req_eb638624f8c94c34b6f132199e69daff | job_id=- | Video upload received
+2026-12-11 16:34:14,744 | WARNING | app.exceptions | request_id=req_eb638624f8c94c34b6f132199e69daff | job_id=- | HTTP error: Dear user, this file format is not supported. Please upload a video in MP4, AVI, MOV, or MKV format.
+2026-12-11 16:34:14,745 | INFO | app.main | request_id=req_eb638624f8c94c34b6f132199e69daff | job_id=- | Request completed | status=415 | duration=0.004 seconds
+2026-12-11 16:35:29,270 | INFO | app.main | request_id=req_28c8412e7cb141f8a15de754c11b33b5 | job_id=- | Request received: POST /video/process
+2026-12-11 16:35:29,361 | WARNING | app.exceptions | request_id=req_28c8412e7cb141f8a15de754c11b33b5 | job_id=- | Request validation failed | details=[{'field': 'body.confidence', 'message': 'Dear user, please enter a valid confidence threshold between 0.0 and 1.0.'}]
+2026-12-11 16:35:29,362 | INFO | app.main | request_id=req_28c8412e7cb141f8a15de754c11b33b5 | job_id=- | Request completed | status=422 | duration=0.092 seconds
+2026-12-11 16:36:53,511 | INFO | app.main | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=- | Request received: POST /video/process
+2026-12-11 16:36:53,602 | INFO | app.routes.video | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=- | Video upload received
+2026-12-11 16:36:53,742 | INFO | app.routes.video | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=a51f0d5a88ee4aa09f66203ab6a7fd17 | Video validation successful
+2026-12-11 16:36:53,762 | INFO | app.routes.video | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=a51f0d5a88ee4aa09f66203ab6a7fd17 | Job successfully created in database
+2026-12-11 16:36:53,765 | INFO | app.main | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=- | Request completed | status=202 | duration=0.254 seconds
+2026-12-11 16:36:53,767 | INFO | app.routes.video | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=a51f0d5a88ee4aa09f66203ab6a7fd17 | Job started | confidence=0.50
+2026-12-11 16:36:53,792 | INFO | app.services.video_processor | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=a51f0d5a88ee4aa09f66203ab6a7fd17 | YOLO video inference started
+2026-12-11 16:36:53,800 | INFO | app.services.video_processor | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=a51f0d5a88ee4aa09f66203ab6a7fd17 | Video properties | frames=226 | fps=25.00 | resolution=2304x1296
+2026-12-11 16:37:35,043 | INFO | app.services.video_processor | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=a51f0d5a88ee4aa09f66203ab6a7fd17 | YOLO inference completed | frames=226 | detections=1005 | average_fps=5.48 | processing_time=41.25 seconds
+2026-12-11 16:37:35,076 | INFO | app.routes.video | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=a51f0d5a88ee4aa09f66203ab6a7fd17 | Video processing completed and results saved in database
+2026-12-11 16:37:35,076 | INFO | app.routes.video | request_id=req_918c40d278f745d89238e56ef161bd9a | job_id=a51f0d5a88ee4aa09f66203ab6a7fd17 | Job ended | duration=41.309 seconds
+2026-12-11 16:38:11,901 | INFO | app.main | request_id=req_14c18827c1094175ab534bae8cf770f8 | job_id=- | Request received: GET /video/status/a51f0d5a88ee4aa09f66203ab6a7fd17
+2026-12-11 16:38:11,905 | INFO | app.main | request_id=req_14c18827c1094175ab534bae8cf770f8 | job_id=- | Request completed | status=200 | duration=0.004 seconds
+2026-12-11 16:38:13,159 | INFO | app.main | request_id=req_284a4143a7a244aabefbc9e8fe3d4858 | job_id=- | Request received: GET /video/status/a51f0d5a88ee4aa09f66203ab6a7fd17
+2026-12-11 16:38:13,163 | INFO | app.main | request_id=req_284a4143a7a244aabefbc9e8fe3d4858 | job_id=- | Request completed | status=200 | duration=0.004 seconds
