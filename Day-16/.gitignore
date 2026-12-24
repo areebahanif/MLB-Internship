@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+day16.db
+.pytest_cache/
+uploads/
+processed/
+*.pt
